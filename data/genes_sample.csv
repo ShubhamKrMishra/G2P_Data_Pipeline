@@ -1,0 +1,7 @@
+id,gene_name,phenotype
+1,brca1,Breast Cancer
+2,tp53,Tumor Suppression
+3,egfr,Lung Cancer
+4,apoe,Alzheimer
+5,,Unknown
+5,apoe,Alzheimer
